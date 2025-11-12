@@ -2,8 +2,8 @@
 import { createClient } from '@supabase/supabase-js';
 import type { Database } from './types';
 
-const SUPABASE_URL = "https://vpajgrngbnnoajdmqany.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZwYWpncm5nYm5ub2FqZG1xYW55Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIxMjA4NjksImV4cCI6MjA2NzY5Njg2OX0.k_8OTPYJHmM2Lt8GK-U5MuONxPgUYtQ_CTlg9TZvItM";
+const SUPABASE_URL = "https://dpoocztiwvzbckmqwzhs.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRwb29jenRpd3Z6YmNrbXF3emhzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjI4NTk0ODYsImV4cCI6MjA3ODQzNTQ4Nn0.4zKXGN94pbNBKtSSIxdB17TG1I5ggbLyXJLvsjZE9d0";
 
 // Import the supabase client like this:
 // import { supabase } from "@/integrations/supabase/client";
