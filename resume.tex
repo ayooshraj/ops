@@ -1,0 +1,171 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=0.7in,right=0.7in,top=0.7in,bottom=0.7in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% Remove page numbers
+\pagestyle{empty}
+
+% Define colors
+\definecolor{linkcolor}{RGB}{0,0,255}
+
+% Hyperref setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkcolor,
+    urlcolor=linkcolor,
+    pdfborder={0 0 0}
+}
+
+% Section formatting
+\titleformat{\section}
+  {\normalfont\large\bfseries\MakeUppercase}
+  {}
+  {0pt}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% Remove paragraph indentation
+\setlength{\parindent}{0pt}
+
+% Custom commands
+\newcommand{\name}[1]{
+  {\Large\textbf{#1}}
+}
+
+\newcommand{\contactline}[4]{
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    #1 & #2 \\
+    #3 & #4
+  \end{tabular*}
+}
+
+\newcommand{\internshipheader}[3]{
+  \textbf{#1} \hfill \textbf{#2} \\
+  \textit{#3}
+}
+
+\newcommand{\projectheader}[2]{
+  \textbf{#1} \hfill \textbf{#2}
+}
+
+\begin{document}
+
+% Header
+\name{Uxxxxx Xxxxx}
+
+\vspace{2pt}
+
+\contactline{LinkedIn: uxxxxx-ggxxxx-123456789}{Email: uxxxxxxxxxx@gmail.com}{GitHub: github.com/Uxxxxxxxxxxxxx}{Phone: +91-1234567890}
+
+\vspace{8pt}
+
+% SKILLS
+\section*{Skills}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*, itemsep=1pt, parsep=0pt, topsep=0pt]
+    \item \textbf{Languages:} C++, JavaScript, C, PHP
+    \item \textbf{Frameworks:} HTML and CSS, Bootstrap, Node.js, React
+    \item \textbf{Tools/Platforms:} MySQL, MongoDB
+    \item \textbf{Soft Skills:} Problem-Solving Skills, Team Player, Project Management, Adaptability
+\end{itemize}
+
+\vspace{5pt}
+
+% INTERNSHIPS
+\section*{Internships}
+\vspace{-5pt}
+
+\internshipheader{Optymyzr - PPC Management Software Company}{Since March 2023}{SDE Intern}
+
+\vspace{3pt}
+
+\textbf{About:} Integrated Google Ads and Bing Ads APIs into Optymyzr's backend infrastructure using CodeIgniter framework. Developed and enhanced the user interface of Optymyzr's web application using React, PHP, and CoffeeScript.
+
+\textbf{Tech stacks used:} Linux , Redux , C\# - CodeIgniter - .NET Framework - React.js - PHP
+
+\vspace{8pt}
+
+\internshipheader{Payban Private Limited}{April 2022 - March 2023}{Freelancer}
+
+\vspace{3pt}
+
+\textbf{Project Overview:} Re-developed a recharge and bill payment platform for the startup called Payban. Managed recharge services, guaranteed network, and enabled users to become agents to offer mobile recharge services.
+
+\textbf{Tech stacks used:} Android and Web platforms
+
+\vspace{5pt}
+
+% PROJECTS
+\section*{Projects}
+\vspace{-5pt}
+
+\projectheader{Payban - Recharge and Bill Payment Platform:}{Duration}
+
+\vspace{3pt}
+
+Recharge and bill payment platform based on frameworks like bootstrap for front-end and the backend using CodeIgniter PHP framework and MySQL for managing databases. Implemented Android application using MIT App Inventor (provided by Google). Developed APIs to form a smooth interface between database and mobile, and the websites.
+
+\textbf{Tech:} HTML, CSS, Javascript, Bootstrap, MySQL, PHP, MIT App Inventor
+
+\vspace{8pt}
+
+\projectheader{Optymyzr - Shareable Dashboards and White Label:}{Duration}
+
+\vspace{3pt}
+
+Shareable Dashboards is a live view of the Account Dashboard contains all the account reports, and can be shared externally as a link with clients or stakeholders.
+
+Enabled agency to add their company's and client's logo in the view of the dashboard, and setting up a Custom Domain for the dashboard
+
+\textbf{Tech:} Tableau, SAP, DNS, SSL Certification, CNAME
+
+\vspace{5pt}
+
+% CERTIFICATES
+\section*{Certificates}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*, itemsep=1pt, parsep=0pt, topsep=0pt]
+    \item Complete Interview Preparation - Self-Paced (C++) by GFG. \hfill Duration
+    \item Development in Flutter by Programming Pathsala \hfill Duration
+\end{itemize}
+
+\vspace{5pt}
+
+% ACHIEVEMENTS
+\section*{Achievements}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*, itemsep=1pt, parsep=0pt, topsep=0pt]
+    \item Secured Global Rank 763rd: \hfill January 2024 \\
+    Among 21k+ participants in Leetcode Biweekly Contest 90
+    \item \textbf{Attained a prominent global ranking at 557th:} \\
+    Among 4k+ participants in Starters 78 Div3
+\end{itemize}
+
+\vspace{5pt}
+
+% EDUCATION
+\section*{Education}
+\vspace{-5pt}
+
+\textbf{Lovely Professional University} \hfill Punjab, India
+
+\textit{Bachelor of Technology - Computer Science and Engineering; CGPA: 8.0} \hfill \textit{Since August 2020}
+
+\vspace{5pt}
+
+\textbf{Rani Laxmi Bai Memorial School} \hfill India Nagar, Lucknow
+
+\textit{Intermediate, Percentage: 93\%} \hfill \textit{April 2018 - March 2020}
+
+\vspace{5pt}
+
+\textbf{Akanksha Children Academy} \hfill Bhitaura, Barabanki
+
+\textit{Matriculation, Percentage: 87\%} \hfill \textit{April 2016 - March 2018}
+
+\end{document}
